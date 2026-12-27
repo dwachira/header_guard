@@ -1,0 +1,22 @@
+<?php
+
+/**
+ * @file
+ * Help text for the Header Guard module.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Routing\RouteMatchInterface;
+use Drupal\Core\Url;
+
+/**
+ * Implements hook_help().
+ */
+function header_guard_help(string $route_name, RouteMatchInterface $route_match): ?string {
+  if ($route_name === 'help.page.header_guard') {
+    $settings = Url::fromRoute('header_guard.settings')->toString();
+    return '<p>' . t('Header Guard sends HTTP security headers with every page, so browsers block clickjacking, content sniffing, mixed content and unwanted access to the camera, microphone and location. Choose the headers on the <a href=":url">settings page</a>. Start any Content Security Policy in report-only mode and watch the browser console before enforcing it.', [':url' => $settings]) . '</p>';
+  }
+  return NULL;
+}

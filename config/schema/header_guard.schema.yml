@@ -1,0 +1,54 @@
+header_guard.settings:
+  type: config_object
+  label: 'Header Guard settings'
+  mapping:
+    enabled:
+      type: boolean
+      label: 'Send security headers'
+    hsts:
+      type: mapping
+      label: 'Strict Transport Security'
+      mapping:
+        enabled:
+          type: boolean
+          label: 'Send HSTS on HTTPS responses'
+        max_age:
+          type: integer
+          label: 'Max age in seconds'
+        include_subdomains:
+          type: boolean
+          label: 'Include subdomains'
+        preload:
+          type: boolean
+          label: 'Ask to be preloaded by browsers'
+    x_frame_options:
+      type: string
+      label: 'X-Frame-Options'
+    x_content_type_options:
+      type: boolean
+      label: 'Send X-Content-Type-Options nosniff'
+    referrer_policy:
+      type: string
+      label: 'Referrer-Policy'
+    permissions_policy:
+      type: string
+      label: 'Permissions-Policy'
+    cross_origin_opener_policy:
+      type: string
+      label: 'Cross-Origin-Opener-Policy'
+    content_security_policy:
+      type: mapping
+      label: 'Content Security Policy'
+      mapping:
+        enabled:
+          type: boolean
+          label: 'Send a Content Security Policy'
+        report_only:
+          type: boolean
+          label: 'Report only, do not enforce'
+        policy:
+          type: string
+          label: 'Policy'
+    exclude_paths:
+      type: string
+      label: 'Paths that get no headers, one per line'

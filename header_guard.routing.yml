@@ -1,0 +1,7 @@
+header_guard.settings:
+  path: '/admin/config/system/header-guard'
+  defaults:
+    _form: '\Drupal\header_guard\Form\SettingsForm'
+    _title: 'Header Guard'
+  requirements:
+    _permission: 'administer header guard'

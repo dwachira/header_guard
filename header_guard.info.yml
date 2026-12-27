@@ -1,0 +1,6 @@
+name: Header Guard
+type: module
+description: 'Adds configurable HTTP security headers, including HSTS, Content Security Policy and Permissions Policy, to every page.'
+core_version_requirement: ^10.3 || ^11
+package: Security
+configure: header_guard.settings

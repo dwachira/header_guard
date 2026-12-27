@@ -1,0 +1,5 @@
+header_guard.settings:
+  title: 'Header Guard'
+  description: 'Configure the HTTP security headers sent with every page.'
+  parent: system.admin_config_system
+  route_name: header_guard.settings

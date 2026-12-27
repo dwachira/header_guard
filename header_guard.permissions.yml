@@ -1,0 +1,4 @@
+administer header guard:
+  title: 'Administer Header Guard'
+  description: 'Change which HTTP security headers the site sends.'
+  restrict access: true

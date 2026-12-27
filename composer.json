@@ -1,0 +1,11 @@
+{
+    "name": "dwachira/header_guard",
+    "description": "Adds configurable HTTP security headers, including HSTS, Content Security Policy and Permissions Policy, to every Drupal page.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "keywords": ["Drupal", "security", "headers", "HSTS", "CSP"],
+    "require": {
+        "php": ">=8.1",
+        "drupal/core": "^10.3 || ^11"
+    }
+}

@@ -1,0 +1,6 @@
+services:
+  header_guard.response_subscriber:
+    class: Drupal\header_guard\EventSubscriber\SecurityHeadersSubscriber
+    arguments: ['@config.factory', '@path.matcher']
+    tags:
+      - { name: event_subscriber }

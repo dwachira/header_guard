@@ -1,0 +1,16 @@
+enabled: true
+hsts:
+  enabled: true
+  max_age: 31536000
+  include_subdomains: false
+  preload: false
+x_frame_options: SAMEORIGIN
+x_content_type_options: true
+referrer_policy: strict-origin-when-cross-origin
+permissions_policy: 'camera=(), microphone=(), geolocation=()'
+cross_origin_opener_policy: same-origin
+content_security_policy:
+  enabled: false
+  report_only: true
+  policy: "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+exclude_paths: ''
